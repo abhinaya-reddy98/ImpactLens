@@ -1,0 +1,6 @@
+campaign_id,campaign_name,campaign_type,description,start_date
+CMP01,Energy Saving Awareness Program,Awareness,"Monthly tips, usage reports and neighbour comparisons.",2025-05-01
+CMP02,Smart Thermostat Adoption,Smart Thermostat,Subsidised smart thermostats with scheduling support.,2025-06-01
+CMP03,Efficient Appliance Replacement,Appliance Replacement,Rebates for replacing old appliances with efficient models.,2025-04-01
+CMP04,Peak Hour Reduction Challenge,Peak Reduction,Incentives for shifting and trimming peak-hour usage.,2025-07-01
+CMP05,Community Conservation Program,Conservation,Coaching and goal setting for household conservation.,2025-06-01
