@@ -1,6 +1,6 @@
 # ImpactLens: Utility Energy Efficiency Campaign Evaluation Platform
 
-**Project link:** https://github.com/YOUR-USERNAME/ImpactLens
+**Project link:** https://github.com/abhinaya-reddy98/ImpactLens
 
 **Stack:** Python · Pandas · Scikit-learn · PostgreSQL · FastAPI · React · Pytest
 
